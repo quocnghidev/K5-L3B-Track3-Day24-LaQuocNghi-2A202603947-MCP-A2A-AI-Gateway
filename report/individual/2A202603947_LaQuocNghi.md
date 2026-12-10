@@ -1,4 +1,4 @@
-# Báo cáo Day 24 · Track 3 · La Quoc Nghi · 2A202603947
+# Báo cáo Day 24 · Track 3 · Lã Quốc Nghị · 2A202603947
 
 Fork: https://github.com/quocnghidev/K5-L3B-Track3-Day24-LaQuocNghi-2A202603947-MCP-A2A-AI-Gateway
 
